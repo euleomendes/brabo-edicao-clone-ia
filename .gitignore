@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+out/
+public/clone/
+public/clone2/
+*.mp4
